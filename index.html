@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>You're Invited – Juhi &amp; Saurabh</title>
+<meta name="claude:search" content="An animated 9:16 envelope-opening engagement invitation: tap the gold wax seal, the flap opens and a royal wine-and-gold Ring Ceremony card rises out. Also known as an animated e-invite or digital envelope invitation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+<style>
+:root{--g1:#fbeec6;--g2:#e6c97a;--g3:#b98f3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#050611}
+body{display:flex;align-items:center;justify-content:center}
+.stage{position:relative;height:min(100vh,calc(100vw*16/9));aspect-ratio:9/16;container-type:size;overflow:hidden;perspective:200cqw;
+ background:radial-gradient(ellipse at 50% 40%,#4a1024 0%,#2a0a1a 45%,#0a0d22 100%);box-shadow:0 0 60px #000}
+.hint{position:absolute;top:22cqw;width:100%;text-align:center;font:italic 600 5cqw 'Cormorant Garamond',Georgia,serif;color:var(--g2);letter-spacing:.05em;transition:opacity .5s}
+.hint b{display:block;font:600 4cqw 'Cinzel',serif;letter-spacing:.3em;margin-bottom:2cqw}
+.env{position:absolute;left:10cqw;top:80cqw;width:80cqw;height:54cqw;transition:transform 1s ease-in .3s,opacity .8s ease .5s}
+.back{position:absolute;inset:0;background:#2b0b1a;border:1px solid var(--g3);z-index:1}
+.front{position:absolute;inset:0;z-index:5;pointer-events:none;filter:drop-shadow(0 -1px 0 rgba(230,201,122,.5))}
+.front i{position:absolute;inset:0;background:linear-gradient(160deg,#6b1630,#45101f)}
+.front .l{clip-path:polygon(0 0,52% 52%,0 100%)}
+.front .r{clip-path:polygon(100% 0,48% 52%,100% 100%);background:linear-gradient(200deg,#6b1630,#3d0e1c)}
+.front .b{clip-path:polygon(0 100%,50% 48%,100% 100%);background:linear-gradient(180deg,#7a1a37,#4e1224)}
+.flap{position:absolute;left:0;top:0;width:100%;height:36cqw;z-index:6;transform-origin:top;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(180deg,#7d1b38,#561327);transition:transform .9s ease,background .9s}
+.flap::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--g2),var(--g2));clip-path:polygon(0 0,100% 0,50% 100%,50% 99%);opacity:.0}
+.seal{position:absolute;left:50%;top:30cqw;width:17cqw;height:17cqw;margin:-8.5cqw 0 0 -8.5cqw;z-index:8;border:0;border-radius:50%;cursor:pointer;
+ background:radial-gradient(circle at 35% 30%,#fbeec6,#d9b560 45%,#8f6c25);box-shadow:0 2cqw 4cqw rgba(0,0,0,.6),inset 0 0 0 1.2cqw rgba(143,108,37,.5);
+ font:400 7.4cqw 'Great Vibes',cursive;color:#4a1024;animation:pulse 1.8s ease-in-out infinite;transition:opacity .4s}
+.seal:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.card{position:absolute;inset:0;z-index:3;container-type:size;overflow:hidden;transform:translateY(18cqw) scale(.3);transition:transform 1.1s cubic-bezier(.2,.8,.2,1);
+ background:radial-gradient(ellipse at 50% 42%,#5a1229 0%,#3a0a1c 35%,#12112b 75%,#080a1a 100%);border:.8cqw solid var(--g3)}
+.open .flap{transform:rotateX(180deg);background:linear-gradient(180deg,#3a0c19,#2b0a16);z-index:2}
+.open .seal{opacity:0;pointer-events:none}
+.open .hint{opacity:0}
+.rise .card{transform:translateY(2cqw) scale(.3);}
+.rise .card{transform:translateY(-12cqw) scale(.3)}
+.full .card{transform:none;z-index:9;border-width:0}
+.full .env{transform:translateY(60cqw);opacity:0}
+.art{position:absolute;inset:0;width:100%;height:100%}
+.txt{position:absolute;left:0;right:0;top:25%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 9cqw}
+.gold{background:linear-gradient(180deg,var(--g1) 0%,var(--g2) 45%,var(--g3) 70%,var(--g1) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.7)) drop-shadow(0 0 14px rgba(230,201,122,.35))}
+.std{font:600 6.2cqw 'Cinzel',Georgia,serif;letter-spacing:.3em;padding-left:.3em}
+.ring{font:italic 600 9cqw 'Cormorant Garamond',Georgia,serif;margin-top:2.2cqh}
+.names{font:19cqw/1.1 'Great Vibes',cursive;margin-top:1.4cqh}
+.dt{font:600 5.1cqw 'Cormorant Garamond',Georgia,serif;letter-spacing:.04em;margin-top:2.6cqh}
+.ven{font:500 5.2cqw 'Cinzel',Georgia,serif;letter-spacing:.14em;margin-top:1.6cqh}
+.tw{animation:tw 3.5s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.3}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.tw,.seal{animation:none}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+ <p class="hint"><b>YOU ARE INVITED</b>Tap the seal to open</p>
+
+ <div class="env" id="env">
+  <div class="back"></div>
+  <div class="front"><i class="l"></i><i class="r"></i><i class="b"></i></div>
+  <div class="flap"></div>
+  <button class="seal" id="seal" aria-label="Open the invitation">J&amp;S</button>
+ </div>
+
+ <div class="card" id="card">
+  <svg class="art" viewBox="0 0 900 1600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+   <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbeec6"/><stop offset=".5" stop-color="#d9b560"/><stop offset="1" stop-color="#8f6c25"/></linearGradient>
+    <radialGradient id="pal" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ffb347" stop-opacity=".55"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+    <g id="jas"><g fill="#fffaf0"><ellipse rx="5" ry="13"/><ellipse rx="5" ry="13" transform="rotate(72)"/><ellipse rx="5" ry="13" transform="rotate(144)"/><ellipse rx="5" ry="13" transform="rotate(216)"/><ellipse rx="5" ry="13" transform="rotate(288)"/></g><circle r="3.5" fill="#e6c97a"/></g>
+    <g id="rose"><circle r="26" fill="#8c0f2b"/><path d="M-22 -4C-14 -24 14 -24 22 -4C16 18 -16 18 -22 -4Z" fill="#b3123a"/><path d="M-12 -2C-6 -14 8 -14 12 -2C8 10 -8 10 -12 -2Z" fill="#d81d4c"/></g>
+   </defs>
+   <g fill="#f6dc94"><circle cx="90" cy="360" r="2" class="tw"/><circle cx="780" cy="400" r="2.2" class="tw"/><circle cx="210" cy="520" r="1.6" class="tw"/><circle cx="700" cy="610" r="1.5" class="tw"/><circle cx="130" cy="780" r="1.8" class="tw"/><circle cx="820" cy="840" r="2" class="tw"/><circle cx="300" cy="330" r="1.4" class="tw"/><circle cx="600" cy="300" r="1.8" class="tw"/></g>
+   <path d="M505 235A110 110 0 1 0 505 425A88 88 0 1 1 505 235Z" fill="url(#gg)" opacity=".92"/>
+   <path d="M545 295l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="url(#gg)"/>
+   <path d="M0 40C150 150 300 150 450 60C600 150 750 150 900 40" fill="none" stroke="#d9b560" stroke-width="2.5"/>
+   <use href="#jas" x="60" y="70"/><use href="#jas" x="130" y="115"/><use href="#jas" x="190" y="140"/><use href="#jas" x="330" y="125"/><use href="#jas" x="840" y="70"/><use href="#jas" x="770" y="115"/><use href="#jas" x="710" y="140"/><use href="#jas" x="570" y="125"/>
+   <use href="#rose" x="30" y="40"/><use href="#rose" x="255" y="148"/><use href="#rose" x="450" y="62"/><use href="#rose" x="645" y="148"/><use href="#rose" x="870" y="40"/>
+   <rect y="1000" width="900" height="600" fill="url(#pal)"/>
+   <g fill="#07081a" stroke="#d9b560" stroke-width="1.5" stroke-opacity=".55"><path d="M0 1600V1380H70V1320L84 1300L98 1320V1380H190V1330Q190 1270 235 1250V1215L245 1200L255 1215V1250Q300 1270 300 1330V1400H380V1290Q380 1190 450 1140Q520 1190 520 1290V1400H600V1330Q600 1270 645 1250V1215L655 1200L665 1215V1250Q710 1270 710 1330V1380H802V1320L816 1300L830 1320V1380H900V1600Z"/></g>
+   <g fill="#ffbf5a" opacity=".85"><path d="M420 1400V1330Q420 1290 450 1275Q480 1290 480 1330V1400Z"/><path d="M215 1400V1362Q215 1340 235 1332Q255 1340 255 1362V1400Z"/><path d="M635 1400V1362Q635 1340 655 1332Q675 1340 675 1362V1400Z"/></g>
+   <rect y="1440" width="900" height="160" fill="#14040c"/>
+   <g fill="#ffd37a"><circle cx="120" cy="1500" r="7" class="tw"/><circle cx="300" cy="1530" r="7" class="tw"/><circle cx="450" cy="1520" r="7" class="tw"/><circle cx="600" cy="1530" r="7" class="tw"/><circle cx="780" cy="1500" r="7" class="tw"/></g>
+  </svg>
+  <div class="txt">
+   <p class="gold std">SAVE THE DATE</p>
+   <p class="gold ring">Ring Ceremony</p>
+   <p class="gold names">Juhi &amp; Saurabh</p>
+   <p class="gold dt">14th February 2026 • 4:00 PM onwards</p>
+   <p class="gold ven">Veena Utsav Palace</p>
+  </div>
+ </div>
+</div>
+<script>
+(function(){
+ var s=document.getElementById('stage'),b=document.getElementById('seal');
+ b.addEventListener('click',function(){
+  s.classList.add('open');
+  setTimeout(function(){s.classList.add('rise')},800);
+  setTimeout(function(){s.classList.remove('rise');s.classList.add('full')},1900);
+ });
+})();
+</script>
+</body>
+</html>
